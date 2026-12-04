@@ -21,9 +21,8 @@ Meu objetivo é me especializar em **Desenvolvimento Back-End com Java**, constr
 
 * 🌱 Atualmente estudando **Java, Spring Boot, Spring Data JPA, APIs REST, SQL e MySQL**, enquanto fortaleço meus conhecimentos em **Git**.
 * 💻 Desenvolvendo projetos para praticar arquitetura em camadas, persistência de dados, APIs REST, validações, testes e princípios de código limpo.
-* 🎮 Fora do código, sou gamer e faço lives na Twitch: **twitch.tv/chocogirl___** — por lá você provavelmente vai me encontrar jogando de tudo um pouco.
+* 🎮 Fora do código, sou gamer e meu jogo favorito da vida é Red Dead Redemption 2.
 * 🎀 Adoro a estética coquette e acredito que a tecnologia também pode ter muito estilo.
-* 🤝 **Aberta a oportunidades:** Estou procurando um **estágio em Desenvolvimento Back-End com Java**, onde eu possa contribuir, crescer profissionalmente e continuar aprendendo ao lado de desenvolvedores experientes.
 
 <br>
 
